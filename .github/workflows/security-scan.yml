@@ -70,7 +70,7 @@ jobs:
           output: trivy-results.sarif
           scanners: vuln,secret,misconfig
           severity: HIGH,CRITICAL
-          version: v0.76.2
+          version: v0.77.0
 
       - name: Upload Trivy SARIF
         if: always()
